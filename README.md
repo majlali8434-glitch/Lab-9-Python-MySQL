@@ -6,6 +6,9 @@
 
 <img width="1842" height="987" alt="image" src="https://github.com/user-attachments/assets/8b4a8f82-0895-4a89-a12b-1909a13bbb86" />
 
-## 2.
+## 2.Connexion avec pooling
 
 <img width="1755" height="1017" alt="image" src="https://github.com/user-attachments/assets/4c481680-81e5-459c-9c34-24143a78843d" />
+
+
+## 3.
