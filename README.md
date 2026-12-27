@@ -19,7 +19,19 @@
 
 <img width="271" height="252" alt="image" src="https://github.com/user-attachments/assets/ee765ae8-ee67-4869-8693-275fe82e7ffa" />
 
-## 4.
+## 4.Créer cli.py (CLI avec Click)
 
 <img width="1860" height="1072" alt="image" src="https://github.com/user-attachments/assets/f8a67262-8744-44ff-abc2-788ea2a4d39f" />
+
+## 5.auvegarde (Backup) et Restauration MySQL
+
+<img width="1800" height="1046" alt="image" src="https://github.com/user-attachments/assets/f0c099cb-18da-4d75-b96c-581f5644ab15" />
+
+
+
+
+<img width="1042" height="1005" alt="image" src="https://github.com/user-attachments/assets/e6ecaf63-3691-4c3b-982e-bac0c0820e0a" />
+
+
+<img width="275" height="257" alt="image" src="https://github.com/user-attachments/assets/98fca939-dd7d-49a3-af24-02c1c23420ef" />
 
