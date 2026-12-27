@@ -11,4 +11,15 @@
 <img width="1755" height="1017" alt="image" src="https://github.com/user-attachments/assets/4c481680-81e5-459c-9c34-24143a78843d" />
 
 
-## 3.
+## 3.ORM SQLAlchemy (models.py)
+
+<img width="1285" height="1012" alt="image" src="https://github.com/user-attachments/assets/b94688ca-3795-4838-8b85-351f5f810b2c" />
+
+     verification de tableau
+
+<img width="271" height="252" alt="image" src="https://github.com/user-attachments/assets/ee765ae8-ee67-4869-8693-275fe82e7ffa" />
+
+## 4.
+
+<img width="1860" height="1072" alt="image" src="https://github.com/user-attachments/assets/f8a67262-8744-44ff-abc2-788ea2a4d39f" />
+
