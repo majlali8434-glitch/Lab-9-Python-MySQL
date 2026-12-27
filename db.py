@@ -6,7 +6,7 @@ pool = pooling.MySQLConnectionPool(
     pool_size=5,
     host="localhost",
     user="root",
-    password="VotreMdp",
+    password="mon mot de passe",
     database="universite",
     autocommit=False
 )
