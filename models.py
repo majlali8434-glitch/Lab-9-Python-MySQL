@@ -2,7 +2,7 @@ from sqlalchemy import create_engine, Column, Integer, String, ForeignKey, Date,
 from sqlalchemy.orm import declarative_base, relationship, sessionmaker
 from urllib.parse import quote_plus
 
-password = quote_plus("Marwa@000ajj@.")
+password = quote_plus("mon mot de passe.")
 engine = create_engine(f"mysql+pymysql://root:{password}@localhost/universite")
 Session = sessionmaker(bind=engine)
 Base = declarative_base()
